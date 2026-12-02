@@ -26,6 +26,7 @@
     # Sub-modules use the short nixvim option namespace (no programs.nixvim. prefix).
     imports = [
       ./options.nix
+      ./plugins/csharp.nix
       ./plugins/extras.nix
       ./plugins/formatting.nix
       ./plugins/fzf-lua.nix

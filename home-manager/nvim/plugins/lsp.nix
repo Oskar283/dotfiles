@@ -15,7 +15,9 @@
       lua_ls.enable = true;
 
       # C# — the Roslyn server from the VS Code C# extension.
-      # Loading projects needs a .NET SDK on PATH; none is bundled here.
+      # Loading projects needs a .NET SDK on PATH — bundled via
+      # plugins/csharp.nix (extraPackages), same version as the Windows
+      # dotnet the projects build with.
       roslyn_ls.enable = true;
 
       # C / C++
